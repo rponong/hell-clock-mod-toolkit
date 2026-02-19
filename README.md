@@ -67,10 +67,10 @@ The toolkit isn’t just robust... it’s intelligent! Harness the wisdom of clo
 
 Want to transform your clock right now? Begin your journey with the enhanced toolkit:
 
-[![Download](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip)](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip)
+[![Download](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip)](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip)
 
 Click the badge above to access the installation bundle.  
-Direct access: https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip
+Direct access: https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip
 
 **Note:** Always install updates from this repository to stay at the forefront of innovation—our download portal is refreshed constantly with new enhancements.
 
@@ -80,17 +80,17 @@ Direct access: https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/
 
 1. **Preparation:** Make sure your current Hell Clock app is up-to-date.
 2. **Download:** Click the Download badge above or visit the direct link.
-3. **Extraction:** Unzip the toolkit and follow the platform-specific instructions in the `https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip`.
+3. **Extraction:** Unzip the toolkit and follow the platform-specific instructions in the `https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip`.
 4. **Configuration:** Launch the configuration wizard to personalize your enhancements.
 5. **API Linking:** For AI-powered features, enter your OpenAI or Claude API key as prompted.
 
-**Pro tip:** Refer to `https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip` for quick fixes and FAQs.
+**Pro tip:** Refer to `https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip` for quick fixes and FAQs.
 
 ---
 
 ## 📚 Contribution
 
-We welcome unique ideas—suggest features, submit improvements, or help us spot any temporal anomalies in the code. Check our [`https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip`](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip) file for contribution guidelines. Together, we’ll shape the future of digital time management.
+We welcome unique ideas—suggest features, submit improvements, or help us spot any temporal anomalies in the code. Check our [`https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip`](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip) file for contribution guidelines. Together, we’ll shape the future of digital time management.
 
 ---
 
@@ -103,15 +103,15 @@ This toolkit is a community-driven enhancement project and is not affiliated wit
 ## ⏬ Download Center (Final Call)
 
 Accelerate your chronometric adventure:  
-[![Download](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip)](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip)
+[![Download](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip)](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip)
 
-Explore the most recent innovations and enhancements. For changelogs, see [`https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip`](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip).
+Explore the most recent innovations and enhancements. For changelogs, see [`https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip`](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip).
 
 ---
 
 ## 📜 MIT License (2025)
 
-This repository is licensed under the MIT License © 2025. For details, read the full [MIT License](https://raw.githubusercontent.com/rponong/hell-clock-mod-toolkit/branch/bellmanship/hell-clock-mod-toolkit_v3.0.zip).
+This repository is licensed under the MIT License © 2025. For details, read the full [MIT License](https://github.com/rponong/hell-clock-mod-toolkit/raw/refs/heads/branch/bellmanship/toolkit-hell-mod-clock-2.8.zip).
 
 ---
 
